@@ -7,7 +7,7 @@
 set -euo pipefail
 
 ### === EDIT VARIABEL INI DULU ==========================================
-DISK="/dev/sda"          # cek dengan `lsblk`, contoh nvme: /dev/nvme0n1
+DISK="/dev/sdc"          # cek dengan `lsblk`, contoh nvme: /dev/nvme0n1
 HOSTNAME="archpc"
 USERNAME="user"
 TIMEZONE="Asia/Jakarta"
